@@ -3,9 +3,9 @@ import Link from 'next/link'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'WebEase — Use the web independently',
+  title: 'WebEase — Making digital independence possible',
   description:
-    'An accessibility-focused browser extension and web assistant that simplifies complex pages, explains confusing elements, and guides users step by step.',
+    'Hack4Service – AccessHack accessibility browser extension project that helps people understand complex websites, interpret confusing elements, and complete digital tasks independently.',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -32,20 +32,20 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </Link>
 
             <nav aria-label="Primary navigation" className="flex items-center gap-4 sm:gap-6 text-sm font-medium">
-              <Link href="/#features" className="text-slate-700 hover:text-slate-950">
-                Features
+              <Link href="/#problem" className="text-slate-700 hover:text-slate-950">
+                The Problem
               </Link>
-              <Link href="/#privacy" className="text-slate-700 hover:text-slate-950">
-                Privacy
+              <Link href="/#solution" className="text-slate-700 hover:text-slate-950">
+                Solution
               </Link>
-              <Link href="/#extension" className="text-slate-700 hover:text-slate-950">
-                Extension
+              <Link href="/#project" className="text-slate-700 hover:text-slate-950">
+                Project
               </Link>
               <Link
-                href="/app"
+                href="/demo"
                 className="rounded-lg bg-[#0D1F3C] px-4 py-2 font-semibold text-white hover:bg-slate-800"
               >
-                Try WebEase
+                Try Judges Demo
               </Link>
             </nav>
           </div>
@@ -58,19 +58,26 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <footer className="border-t border-slate-200 bg-white">
           <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-6 text-sm text-slate-600">
             <div>
-              <p className="font-semibold text-slate-900">WebEase — Use the web independently.</p>
-              <p>Less confusion. More understanding. Greater independence.</p>
+              <p className="font-semibold text-slate-900">
+                WebEase · Hack4Service – AccessHack
+              </p>
+              <p>Making the web easier to understand. Making digital independence possible.</p>
             </div>
             <div className="flex flex-wrap gap-6">
+              <Link href="/demo" className="hover:text-slate-900 underline">
+                Judges Demo
+              </Link>
               <Link href="/app" className="hover:text-slate-900 underline">
-                Web Assistant
+                Text Assistant
               </Link>
-              <Link href="/#extension" className="hover:text-slate-900 underline">
-                Install Extension
-              </Link>
-              <Link href="/#privacy" className="hover:text-slate-900 underline">
-                Privacy Principles
-              </Link>
+              <a
+                href="https://github.com/samir-code-start/Web-Ease"
+                target="_blank"
+                rel="noreferrer"
+                className="hover:text-slate-900 underline"
+              >
+                GitHub Source
+              </a>
             </div>
           </div>
         </footer>
