@@ -4,6 +4,25 @@
 
 ---
 
+## 2026-12-18 — Session 4: Hackathon Narrative Website & `/demo` Extension Simulator (`DEMO-001`)
+
+- **Sprint / Task Reference:** `DEMO-001`
+- **Objective:** Reframe the public website around the Hack4Service – AccessHack problem-first narrative and build the `/demo` interactive Extension Simulator reusing ClearPath/WebEase patterns.
+- **Work Completed:**
+  - Created `web/src/lib/demoExtractor.ts` (scoped privacy-safe DOM extractor mirroring `clearpath-extension/src/content/extractor.ts`, never reading `.value` on inputs).
+  - Created `web/src/app/demo/page.tsx` (`/demo`): simulated browser with controlled University Examination Application form + simulated WebEase extension panel supporting Understand This Page, Explain This Element (click-to-select + Escape cancel), Guide Me Through a Task (step-by-step highlight + manual Done/Restart/Cancel), follow-up Q&A, plus live Read Aloud (Web Speech API), Simplify Notice, Reading Mode, Reading Ruler, and Paragraph Focus.
+  - Updated `web/src/app/layout.tsx` and `web/src/app/page.tsx` to follow the problem-first hackathon narrative (`Hero → The Problem → Human Impact → Solution → Judges Demo → Project & Architecture`), with placeholder for future extension install link and GitHub link (`https://github.com/samir-code-start/Web-Ease`).
+  - Added `web/.eslintrc.json` (`next/core-web-vitals`).
+- **Tests Executed and Actual Results:**
+  - `pnpm --dir web typecheck` → Exit 0
+  - `pnpm --dir web lint` → Exit 0 (`No ESLint warnings or errors`)
+  - `pnpm --dir web test` → Exit 0 (1 test file, 4 tests passed)
+  - `pnpm --dir web build` → Exit 0 (`next build` generated 8 routes including `/demo`)
+- **Next Actions:**
+  - Push to `origin/main` for Vercel auto-deploy and verify `/demo` in a live browser.
+
+---
+
 ## 2026-12-18 — Session 3: Gemini Migration, Public Website & Functional Web App (`WEB-001`)
 
 - **Sprint / Task Reference:** `WEB-001`

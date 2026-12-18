@@ -52,6 +52,12 @@ pnpm --dir clearpath-extension install
 
 ## 5. Actual Verified Results
 
+### Run: 2026-12-18 (`DEMO-001`: Hackathon Website & `/demo` Extension Simulator)
+- **`pnpm --dir web typecheck`** → **PASSED** (exit code `0`)
+- **`pnpm --dir web lint`** → **PASSED** (exit code `0`, `No ESLint warnings or errors`)
+- **`pnpm --dir web test`** → **PASSED** (exit code `0`, 1 test file, 4 tests passed)
+- **`pnpm --dir web build`** → **PASSED** (exit code `0`, `next build` generated 8 routes including `/demo`)
+
 ### Run: 2026-12-18 (`WEB-001`: Gemini Migration + `web/` Platform)
 - **`pnpm --dir web typecheck`** → **PASSED** (exit code `0`)
 - **`pnpm --dir web test`** → **PASSED** (exit code `0`, 1 test file, 4 tests passed)

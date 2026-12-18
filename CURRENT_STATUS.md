@@ -8,7 +8,7 @@
 - **Phase:** Post-v0.7.0 Baseline / WebEase Documentation Initialized (Preparing Phase 8: WebEase Foundation & Nemotron/LiteLLM Integration)
 
 ## 2. Latest Completed Milestone
-- **`WEB-001` (2026-12-18):** Built `web/` Next.js public website (`/`), functional WebEase Assistant (`/app`), and server-side Gemini API (`/api/assist`, `/api/health`); configured `web/.env.local` with `GEMINI_API_KEY`; migrated Chrome extension to `WebEaseAPIProvider`.
+- **`DEMO-001` (2026-12-18):** Built the Hack4Service – AccessHack problem-first landing page (`/`) and interactive `/demo` Extension Simulator (University Exam Form + Understand/Explain/Guide + Read Aloud/Simplify/Reading Mode/Ruler/Paragraph Focus), deployed on Vercel (`https://web-ease.vercel.app`).
 
 ## 3. Current Active Task
 - Ready for **`QA-001`** (live browser + Vercel deployment verification).
@@ -35,8 +35,9 @@
 
 ## 7. Latest Test Status (Verified 2026-12-18)
 - `pnpm --dir web typecheck` → **PASSED** (Exit 0)
+- `pnpm --dir web lint` → **PASSED** (0 warnings/errors)
 - `pnpm --dir web test` → **PASSED** (1 test file, 4 tests passed)
-- `pnpm --dir web build` → **PASSED** (`next build` succeeded, 7 routes)
+- `pnpm --dir web build` → **PASSED** (`next build` succeeded, 8 routes including `/demo`)
 - `pnpm --dir clearpath-extension lint` → **PASSED** (Exit 0)
 - `pnpm --dir clearpath-extension typecheck` → **PASSED** (Exit 0)
 - `pnpm --dir clearpath-extension test` → **PASSED** (21 test files, 472 tests passed)
