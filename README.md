@@ -12,7 +12,7 @@ WebEase is an accessibility-focused platform that helps people understand comple
 1. Create `web/.env.local` (never commit this file):
    ```bash
    GEMINI_API_KEY=your_gemini_api_key
-   GEMINI_MODEL=gemini-4-hydrogen
+   GEMINI_MODEL=gemini-3.5-flash-lite
    ```
 2. On Vercel, set Root Directory to `web` and add `GEMINI_API_KEY` (and optional `GEMINI_MODEL`) in **Project Settings → Environment Variables**.
 

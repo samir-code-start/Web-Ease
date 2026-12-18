@@ -6,7 +6,7 @@ import type {
   TaskGuideResult,
 } from './types'
 
-const DEFAULT_MODEL = 'gemini-4-hydrogen'
+const DEFAULT_MODEL = 'gemini-3.5-flash-lite'
 const GEMINI_TIMEOUT_MS = 30_000
 
 function formatElements(snapshot: PageSnapshot): string {
